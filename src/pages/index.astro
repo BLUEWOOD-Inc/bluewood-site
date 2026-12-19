@@ -4,7 +4,10 @@ import Layout from '../layouts/Layout.astro';
 import LinkCard from '../components/LinkCard.astro';
 ---
 
-<Layout title="Home">
+<Layout
+  title="ホーム"
+  description="株式会社BLUEWOODの公式サイト。Webサイト制作と独自ドメインのメール設定で、デジタル上の信頼を整えます。"
+>
   <!-- HERO -->
   <section class="min-h-[90vh] flex items-center relative overflow-hidden">
     <div class="absolute inset-0 pointer-events-none">
@@ -30,14 +33,14 @@ import LinkCard from '../components/LinkCard.astro';
 
         <div class="flex flex-wrap gap-4 pl-[calc(1.5rem+1px)]">
           <a
-            href="/about"
+            href="/about/"
             class="inline-flex items-center gap-2 bg-ink text-white px-7 py-3 text-xs font-semibold tracking-[0.15em] uppercase hover:bg-accent transition-colors duration-300"
           >
             About us
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
           <a
-            href="/service"
+            href="/service/"
             class="inline-flex items-center gap-2 border border-ink text-ink px-7 py-3 text-xs font-semibold tracking-[0.15em] uppercase hover:border-accent hover:text-accent transition-colors duration-300"
           >
             Our Service
@@ -59,19 +62,19 @@ import LinkCard from '../components/LinkCard.astro';
 
       <div class="grid md:grid-cols-3 gap-px bg-line border border-line">
         <LinkCard
-          href="/about"
+          href="/about/"
           label="About"
           title="Vision"
           description="テクノロジーで社会のデジタルインフラを構築する、私たちの理念。"
         />
         <LinkCard
-          href="/service"
+          href="/service/"
           label="Service"
           title="Webサイト制作・メール設定"
           description="Webサイトの制作から、独自ドメインのメール環境構築まで。"
         />
         <LinkCard
-          href="/news"
+          href="/news/"
           label="News"
           title="最新情報"
           description="お知らせやプレスリリースなど、BLUEWOODの最新情報。"

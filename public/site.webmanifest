@@ -1,0 +1,22 @@
+{
+  "name": "株式会社BLUEWOOD",
+  "short_name": "BLUEWOOD",
+  "description": "世界はもっと便利になる気がする。その「もっと」を、ITでつくる。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#1971FF",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

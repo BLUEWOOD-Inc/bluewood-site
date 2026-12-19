@@ -1,0 +1,29 @@
+---
+import '../styles/global.css';
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="ページが見つかりません"
+  description="お探しのページは存在しないか、移動した可能性があります。"
+  noindex={true}
+>
+  <section class="min-h-[60vh] flex items-center py-24">
+    <div class="page-container max-w-2xl">
+      <p class="text-xs font-bold tracking-[0.3em] text-accent uppercase font-display mb-6">404</p>
+      <h1 class="text-3xl md:text-4xl font-bold text-ink tracking-tight mb-6">
+        ページが見つかりません
+      </h1>
+      <p class="text-sm text-ink-muted leading-[2] font-medium mb-10">
+        URLが変更されたか、削除された可能性があります。<br />
+        トップページ、または各メニューから目的のページへお進みください。
+      </p>
+      <a
+        href="/"
+        class="inline-flex items-center gap-2 bg-ink text-white px-7 py-3 text-xs font-semibold tracking-[0.15em] uppercase hover:bg-accent transition-colors duration-300"
+      >
+        トップへ戻る
+      </a>
+    </div>
+  </section>
+</Layout>
