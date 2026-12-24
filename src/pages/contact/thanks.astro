@@ -1,0 +1,33 @@
+---
+import '../../styles/global.css';
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+---
+
+<Layout
+  title="送信しました"
+  description="お問い合わせを受け付けました。"
+  noindex={true}
+>
+  <PageHeader
+    label="Contact"
+    title="送信しました"
+    description="お問い合わせありがとうございます。内容を確認のうえ、ご連絡します。"
+  />
+
+  <section class="py-24">
+    <div class="page-container max-w-2xl">
+      <div class="border border-line p-10 md:p-14">
+        <p class="text-sm text-ink-muted leading-[2] font-medium mb-10">
+          通常2〜3営業日以内にご返信いたします。内容によってはお時間をいただく場合がございます。
+        </p>
+        <a
+          href="/"
+          class="inline-flex items-center gap-2 border border-ink text-ink px-7 py-3 text-xs font-semibold tracking-[0.15em] uppercase hover:border-accent hover:text-accent transition-colors duration-300"
+        >
+          トップへ戻る
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

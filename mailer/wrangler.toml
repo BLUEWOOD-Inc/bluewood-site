@@ -1,0 +1,15 @@
+name = "bluewood-contact-mailer"
+main = "src/index.js"
+compatibility_date = "2026-12-19"
+workers_dev = false
+preview_urls = false
+
+[[send_email]]
+name = "EMAIL"
+destination_address = "contact@bluewood.co.jp"
+allowed_sender_addresses = ["noreply@forms.bluewood.co.jp"]
+
+[vars]
+MAIL_TO = "contact@bluewood.co.jp"
+MAIL_FROM = "noreply@forms.bluewood.co.jp"
+MAIL_FROM_NAME = "BLUEWOOD お問い合わせ"

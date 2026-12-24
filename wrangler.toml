@@ -1,3 +1,19 @@
 name = "bluewood-site"
 compatibility_date = "2026-12-19"
 pages_build_output_dir = "./dist"
+
+[[services]]
+binding = "MAILER"
+service = "bluewood-contact-mailer"
+
+[env.production]
+
+[[env.production.services]]
+binding = "MAILER"
+service = "bluewood-contact-mailer"
+
+[env.preview]
+
+[[env.preview.services]]
+binding = "MAILER"
+service = "bluewood-contact-mailer"
