@@ -6,7 +6,7 @@ import PageHeader from '../components/PageHeader.astro';
 
 <Layout
   title="会社概要"
-  description="株式会社BLUEWOODの会社名、代表者、設立、所在地などの基本情報です。"
+  description="株式会社BLUEWOODの会社名、代表者、設立、資本金、所在地などの基本情報です。"
 >
   <PageHeader
     label="Company"
@@ -21,7 +21,8 @@ import PageHeader from '../components/PageHeader.astro';
           [
             { label: 'Company Name', value: '株式会社BLUEWOOD', bold: true },
             { label: 'Representative', value: '代表取締役 青木 諒' },
-            { label: 'Established', value: '2026年10月' },
+            { label: 'Established', value: '2026年12月' },
+            { label: 'Capital', value: '300万円' },
             { label: 'Location', value: '大阪府茨木市' },
           ].map(({ label, value, bold }) => (
             <div class="py-6 grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-8">
